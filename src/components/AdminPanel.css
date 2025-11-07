@@ -1,0 +1,410 @@
+.admin-panel {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    padding: 20px;
+  }
+  
+  .admin-header {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 30px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .admin-header h1 {
+    text-align: center;
+    font-size: 2rem;
+    color: #ffd700;
+    margin-bottom: 20px;
+    text-shadow: 0 2px 10px rgba(255, 215, 0, 0.3);
+  }
+  
+  .admin-tabs {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+  }
+  
+  .tab {
+    padding: 12px 24px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    transition: all 0.3s ease;
+  }
+  
+  .tab:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+  
+  .tab.active {
+    background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+    border-color: #ffd700;
+    color: #000;
+  }
+  
+  .admin-controls {
+    margin-bottom: 20px;
+  }
+  
+  .search-input {
+    width: 100%;
+    max-width: 400px;
+    padding: 15px 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    color: white;
+    font-size: 1rem;
+    backdrop-filter: blur(10px);
+  }
+  
+  .search-input:focus {
+    outline: none;
+    border-color: #ffd700;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+  }
+  
+  .search-input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+  }
+  
+  .add-money-panel {
+    background: linear-gradient(135deg, rgba(0, 255, 136, 0.1) 0%, rgba(0, 204, 136, 0.1) 100%);
+    border: 2px solid rgba(0, 255, 136, 0.3);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 30px;
+    animation: fadeIn 0.3s ease;
+  }
+  
+  .add-money-panel h3 {
+    color: #00ff88;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+  
+  .add-money-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+  
+  .amount-input {
+    flex: 1;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+  }
+  
+  .amount-input:focus {
+    outline: none;
+    border-color: #00ff88;
+  }
+  
+  .add-button {
+    padding: 12px 24px;
+    background: linear-gradient(135deg, #00ff88 0%, #00cc88 100%);
+    color: #000;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+  }
+  
+  .add-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 255, 136, 0.4);
+  }
+  
+  .cancel-button {
+    padding: 12px 24px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+  }
+  
+  .cancel-button:hover {
+    background: rgba(255, 255, 255, 0.2);
+  }
+  
+  .quick-amounts {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .quick-amount-btn {
+    padding: 8px 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    transition: all 0.3s ease;
+  }
+  
+  .quick-amount-btn:hover {
+    background: rgba(0, 255, 136, 0.2);
+    border-color: #00ff88;
+  }
+  
+  .players-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+  }
+  
+  .player-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+  }
+  
+  .player-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  }
+  
+  .player-card.active {
+    border-color: rgba(0, 255, 136, 0.5);
+    background: rgba(0, 255, 136, 0.05);
+  }
+  
+  .player-card.waiting {
+    border-color: rgba(255, 215, 0, 0.5);
+    background: rgba(255, 215, 0, 0.05);
+  }
+  
+  .player-card.cashed_out {
+    border-color: rgba(255, 0, 128, 0.5);
+    background: rgba(255, 0, 128, 0.05);
+  }
+  
+  .player-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+  }
+  
+  .player-card-header h3 {
+    color: #ffd700;
+    font-size: 1.2rem;
+  }
+  
+  .status-badge {
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+  
+  .status-badge.active {
+    background: #00ff88;
+    color: #000;
+  }
+  
+  .status-badge.waiting {
+    background: #ffd700;
+    color: #000;
+  }
+  
+  .status-badge.cashed_out {
+    background: #ff0080;
+    color: white;
+  }
+  
+  .player-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+  
+  .stat {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+  }
+  
+  .stat-label {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.6);
+    margin-bottom: 5px;
+  }
+  
+  .stat-value {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: white;
+  }
+  
+  .stat-value.green {
+    color: #00ff88;
+  }
+  
+  .stat-value.red {
+    color: #ff4444;
+  }
+  
+  .player-actions {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+  
+  .action-btn {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+  }
+  
+  .action-btn.primary {
+    background: linear-gradient(135deg, #00ff88 0%, #00cc88 100%);
+    color: #000;
+  }
+  
+  .action-btn.primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 255, 136, 0.4);
+  }
+  
+  .action-btn.danger {
+    background: linear-gradient(135deg, #ff4444 0%, #cc0000 100%);
+    color: white;
+  }
+  
+  .action-btn.danger:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(255, 68, 68, 0.4);
+  }
+  
+  .player-time {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.5);
+    text-align: center;
+  }
+  
+  .admin-leaderboard {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  .admin-leaderboard h2 {
+    text-align: center;
+    color: #ffd700;
+    font-size: 2rem;
+    margin-bottom: 30px;
+  }
+  
+  .leaderboard-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .no-data {
+    text-align: center;
+    padding: 40px;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 1.2rem;
+  }
+  
+  .leaderboard-item {
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+  }
+  
+  .leaderboard-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  }
+  
+  .leaderboard-item.rank-1 {
+    border-color: #ffd700;
+    background: rgba(255, 215, 0, 0.1);
+  }
+  
+  .leaderboard-item.rank-2 {
+    border-color: #c0c0c0;
+    background: rgba(192, 192, 192, 0.1);
+  }
+  
+  .leaderboard-item.rank-3 {
+    border-color: #cd7f32;
+    background: rgba(205, 127, 50, 0.1);
+  }
+  
+  .rank {
+    font-size: 2rem;
+    font-weight: bold;
+    min-width: 60px;
+    text-align: center;
+  }
+  
+  .player-info {
+    flex: 1;
+  }
+  
+  .player-name {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #ffd700;
+    margin-bottom: 5px;
+  }
+  
+  .player-details {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.6);
+  }
+  
+  .player-balance {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #00ff88;
+  }
+  
+  @media (max-width: 768px) {
+    .players-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .add-money-form {
+      flex-direction: column;
+    }
+  
+    .admin-tabs {
+      flex-direction: column;
+    }
+  
+    .leaderboard-item {
+      flex-direction: column;
+      text-align: center;
+    }
+  }

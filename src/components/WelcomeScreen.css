@@ -1,0 +1,255 @@
+.welcome-screen {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1a0033 0%, #0a0015 50%, #1a0033 100%);
+    position: relative;
+    overflow: hidden;
+    padding: 20px;
+  }
+  
+  .welcome-neon-bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
+  
+  .neon-circle {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    animation: float 20s ease-in-out infinite;
+  }
+  
+  .neon-circle-1 {
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(255, 0, 150, 0.3) 0%, transparent 70%);
+    top: -100px;
+    left: -100px;
+    animation-delay: 0s;
+  }
+  
+  .neon-circle-2 {
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(0, 150, 255, 0.3) 0%, transparent 70%);
+    bottom: -150px;
+    right: -150px;
+    animation-delay: 5s;
+  }
+  
+  .neon-circle-3 {
+    width: 250px;
+    height: 250px;
+    background: radial-gradient(circle, rgba(255, 215, 0, 0.3) 0%, transparent 70%);
+    top: 50%;
+    left: 50%;
+    animation-delay: 10s;
+  }
+  
+  @keyframes float {
+    0%, 100% {
+      transform: translate(0, 0) scale(1);
+    }
+    33% {
+      transform: translate(50px, -50px) scale(1.1);
+    }
+    66% {
+      transform: translate(-50px, 50px) scale(0.9);
+    }
+  }
+  
+  .welcome-content {
+    position: relative;
+    z-index: 1;
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+    animation: fadeIn 1s ease;
+  }
+  
+  .slot-icons-header {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 30px;
+    font-size: 3rem;
+  }
+  
+  .icon-spin {
+    display: inline-block;
+    animation: spin 3s linear infinite;
+  }
+  
+  .icon-spin.delay-1 {
+    animation-delay: 0.5s;
+  }
+  
+  .icon-spin.delay-2 {
+    animation-delay: 1s;
+  }
+  
+  @keyframes spin {
+    0% {
+      transform: rotateY(0deg);
+    }
+    100% {
+      transform: rotateY(360deg);
+    }
+  }
+  
+  .welcome-title {
+    margin-bottom: 10px;
+  }
+  
+  .neon-text {
+    font-size: 2rem;
+    font-weight: bold;
+    background: linear-gradient(90deg, #ff0080, #ff8c00, #40e0d0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: glow 2s ease-in-out infinite;
+  }
+  
+  .party-title {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  .name-highlight {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #ffd700;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.8),
+                 0 0 20px rgba(255, 215, 0, 0.5);
+  }
+  
+  .and-text {
+    font-size: 1.2rem;
+    color: #ffffff;
+    margin: 5px 0;
+  }
+  
+  .casino-subtitle {
+    font-size: 1.5rem;
+    margin-bottom: 40px;
+    color: #00ffff;
+    text-shadow: 0 0 10px rgba(0, 255, 255, 0.8);
+  }
+  
+  .welcome-form {
+    margin-bottom: 30px;
+  }
+  
+  .input-group {
+    margin-bottom: 20px;
+  }
+  
+  .name-input {
+    width: 100%;
+    padding: 18px 24px;
+    font-size: 1.1rem;
+    border: 2px solid #ff0080;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    backdrop-filter: blur(10px);
+    text-align: center;
+    transition: all 0.3s ease;
+  }
+  
+  .name-input:focus {
+    outline: none;
+    border-color: #ffd700;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+    transform: scale(1.02);
+  }
+  
+  .name-input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+  }
+  
+  .error-message {
+    color: #ff4444;
+    margin-top: 10px;
+    font-size: 0.9rem;
+  }
+  
+  .enter-button {
+    width: 100%;
+    padding: 18px 24px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    background: linear-gradient(135deg, #ff0080 0%, #ff8c00 100%);
+    color: white;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 0, 128, 0.4);
+  }
+  
+  .enter-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 0, 128, 0.6);
+  }
+  
+  .enter-button:active {
+    transform: translateY(0);
+  }
+  
+  .button-icon {
+    font-size: 1.5rem;
+    transition: transform 0.3s ease;
+  }
+  
+  .enter-button:hover .button-icon {
+    transform: translateX(5px);
+  }
+  
+  .welcome-footer {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    backdrop-filter: blur(10px);
+  }
+  
+  .info-text {
+    color: #ffd700;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+  
+  @media (max-width: 768px) {
+    .slot-icons-header {
+      font-size: 2.5rem;
+      gap: 20px;
+    }
+  
+    .neon-text {
+      font-size: 1.5rem;
+    }
+  
+    .name-highlight {
+      font-size: 1.4rem;
+    }
+  
+    .casino-subtitle {
+      font-size: 1.2rem;
+    }
+  
+    .name-input,
+    .enter-button {
+      font-size: 1rem;
+      padding: 15px 20px;
+    }
+  }
